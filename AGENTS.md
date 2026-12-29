@@ -34,6 +34,6 @@ The goals and their reasons are in `README.md`, "Design goals". What they mean f
   the tag; `.github/workflows/release.yml` tests, checks the tag is on `main` and matches the
   manifest, and attaches the zip to a GitHub release, which is uploaded in the store's Developer
   Dashboard
-- Store listing text: `store/listing.md`. Icons and store images are rendered from
+- Store listing text: `store/listing.md`. Icons, store images and the website cards are rendered from
   `icons/icon.svg` and `store/*.html`: `npm install --no-save playwright && npx playwright install
   chromium && node scripts/render-images.mjs`, then commit the PNGs
